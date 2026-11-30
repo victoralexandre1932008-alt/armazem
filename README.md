@@ -68,3 +68,9 @@ java --module-path /caminho/para/javafx/lib --add-modules javafx.controls Sistem
 1. **Credenciais Padrão de Teste:**
   * **Gerente:** `gerente@armazem.com` | Senha: `123456`
   * **Cliente:** `cliente@email.com` | Senha: `123456`m, composição de pedido, total, tempo, finalização e persistência estão incluídos.
+
+ ### 🤖 Declaração de Uso de IA Generativa
+
+Declaro para fins acadêmicos que ferramentas de Inteligência Artificial Generativa (como o Gemini) foram utilizadas durante o desenvolvimento do projeto.
+
+**Onde foi usada:** Na estruturação das hierarquias de POO (interfaces `Fragil` e `GerenciavelEstoque`), no mapeamento e estilização visual dinâmica da `TableView` em JavaFX e na formatação deste documento de introdução.
