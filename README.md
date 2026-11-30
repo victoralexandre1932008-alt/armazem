@@ -24,15 +24,25 @@ Tudo isso foi construído aplicando na prática os pilares fundamentais da **POO
 
 ## ⚙️ Funcionalidades e Regras de Negócio Implementadas
 ⚙️ Regras de Negócio Implementadas (RN01 a RN10)O projeto cumpre rigorosamente as 10 Regras de Negócio estipuladas no relatório técnico:
+
 🛡️ RN01 - Validação Rigorosa de Dados: Nomes com no mínimo 3 caracteres, e-mails válidos (@), senhas de no mínimo 6 caracteres, preços/pesos estritamente positivos e limites técnicos (voltagem 110V/220V e garantia entre 0 e 60 meses).
+
 🏷️ RN02 - Código Sequencial Automático: O armazém atribui e controla automaticamente o ID sequencial de cada produto a partir de 1.
+
 ⚖️ RN03 - Controle de Capacidade em kg: Impede a inclusão de mercadorias que excedam a capacidade física máxima de carga do armazém.
+
 🚨 RN04 - Alertas visuais e Controle de Validade:Visão do Gerente: Destaque em vermelho para produtos vencidos e em amarelo para estoque crítico (estoque atual $\le$ estoque mínimo).Visão do Cliente: Ocultação automática de produtos vencidos ou sem estoque.
+
 💸 RN05 - Taxas de Manuseio Polimórficas:Alimentos: 2% do preço unitário.Bebidas: 3% do preço unitário.Eletrônicos: 5% do preço unitário.
+
 📦 RN06 - Embalagem Especial para Frágeis: Taxa adicional fixa de R$ 4,00 por unidade para itens que implementam Fragil (Bebidas e Eletrônicos).
+
 🛒 RN07 - Consolidação no Carrinho: Acúmulo automático de quantidades quando um item é readicionado e cálculo individual por item (preço + taxa manuseio + taxa embalagem) × quantidade.
+
 ⏱️ RN08 - Cálculo do Total e Tempo de Espera: Exibição em tempo real do valor total do pedido e do tempo total estimado de separação do lote em minutos.
+
 🔄 RN09 - Baixa no Estoque e Finalização: Baixa automática das unidades no estoque do armazém e transição do status do pedido para FINALIZADO.
+
 💾 RN10 - Persistência Binária Serializada: Gravação e carregamento automático das listas de armazéns e usuários no arquivo dados_armazem.dat.
 ---
 
